@@ -53,8 +53,8 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
     ],
     description:
       "Visualize JSON data format in form of a tree or graph. Application is made using Nextjs, Tailwindcss and Monaco Editor. Design image can be downloaded from this app.",
-    sourceCodeHref: "https://github.com/HelenB00/jsontree",
-    liveWebsiteHref: "https://jsontree.vercel.app",
+    sourceCodeHref: "https://github.com/HelenB1031/port-jsontree",
+    // liveWebsiteHref: "https://jsontree.vercel.app",
   },
   {
     name: "Kanban app",
@@ -66,8 +66,8 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
     ],
     description:
       "Keep track of projects and tasks in different categories. Drag and drop card from tables. Assign user and priority to task and many more features. This app is made using Reactjs, Typescript, Tailwindcss and React-beautiful-dnd library.",
-    sourceCodeHref: "https://github.com/HelenB00/kanban",
-    liveWebsiteHref: "https://kannban-board.vercel.app",
+    sourceCodeHref: "https://github.com/HelenB1031/port-kanban",
+    // liveWebsiteHref: "https://kannban-board.vercel.app",
   },
   {
     name: "Many Games",
@@ -81,8 +81,8 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
     ],
     description:
       "Many short and fun games using Reactjs, Typescript and Tailwindcss with collaboration with other developers",
-    sourceCodeHref: "https://github.com/HelenB00/manygames",
-    liveWebsiteHref: "https://manygames.vercel.app",
+    sourceCodeHref: "https://github.com/HelenB1031/port-manygames",
+    // liveWebsiteHref: "https://manygames.vercel.app",
   },
   {
     name: "My portfolio",
@@ -93,8 +93,8 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
     ],
     description:
       "My personal portfolio website made using Nextjs, tailwindcss and framer motion.",
-    sourceCodeHref: "https://github.com/HelenB00/myportfolio",
-    liveWebsiteHref: siteMetadata.siteUrl,
+    sourceCodeHref: "https://github.com/HelenB1031/own-port",
+    // liveWebsiteHref: siteMetadata.siteUrl,
   },
   {
     name: "Covid Tracker",
@@ -106,8 +106,8 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
     ],
     description:
       "Get latest covid related stats in a table where user can filter using country and cases. It also has a map which show every countries data for quick view. It uses an open source api (disease.sh). Made using Reactjs, Javascript and MUI",
-    sourceCodeHref: "https://github.com/HelenB00/CovidTracker",
-    liveWebsiteHref: "https://bumbaiya.github.io/CovidTracker",
+    sourceCodeHref: "https://github.com/HelenB1031/port-CovidTracker",
+    // liveWebsiteHref: "https://bumbaiya.github.io/CovidTracker",
   },
   {
     name: "Stock predictor",
@@ -120,6 +120,6 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
     ],
     description:
       "Get prediction of opening and closing price of stocks price. Frontend is made using Reactjs and backend is made using Flask and Machine learning model are trained using Tensorflow",
-    sourceCodeHref: "https://github.com/HelenB00/Stock-Market-Predictor",
+    sourceCodeHref: "https://github.com/HelenB1031/port-Stock-Market-Predictor",
   },
 ];
